@@ -1,0 +1,32 @@
+name: Validate data
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate against the JSON Schema
+        run: node scripts/validate.mjs
+      - name: CSV and README are generated from the JSON
+        run: |
+          node scripts/build.mjs
+          git diff --exit-code -- csv README.md || (echo "::error::Generated files are out of date. Run: node scripts/build.mjs" && exit 1)
+      - name: Example runs
+        run: |
+          python examples/monthly_bill.py --requests 1000 --input 2000 --output 500
+          python examples/monthly_bill.py --requests 200 --input 300000 --output 1500 --cache 0.5 --batch --rate 1.53 --currency AUD
