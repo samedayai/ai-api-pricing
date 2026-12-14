@@ -1,0 +1,22 @@
+{
+  "name": "ai-api-pricing",
+  "version": "1.0.0",
+  "description": "Up-to-date API prices for GPT, Claude, Gemini and DeepSeek models (input, output, cached, batch) in JSON + CSV, each with its source and date checked.",
+  "type": "module",
+  "exports": {
+    ".": "./data/api_prices.json",
+    "./schema": "./schema/api_prices.schema.json"
+  },
+  "files": ["data", "csv", "schema"],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs"
+  },
+  "keywords": ["llm", "api", "pricing", "openai", "anthropic", "gemini", "deepseek", "dataset"],
+  "homepage": "https://samedayai.co/tools/ai-api-cost-calculator",
+  "repository": { "type": "git", "url": "git+https://github.com/samedayai/ai-api-pricing.git" },
+  "author": "Same Day AI (https://samedayai.co)",
+  "license": "MIT",
+  "private": true
+}
