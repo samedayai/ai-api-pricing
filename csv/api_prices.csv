@@ -1,14 +1,15 @@
 id,name,maker,tier,input_usd_per_1m,output_usd_per_1m,cached_input_usd_per_1m,batch_multiplier,offpeak_multiplier,long_context_over_tokens,long_input_usd_per_1m,long_output_usd_per_1m,long_cached_usd_per_1m,free_tier,source,checked
-gpt-6.3-astra,GPT-6.3 Astra,OpenAI,top,8,40,0.4,0.5,,272000,16,60,0.8,false,https://developers.openai.com/api/docs/pricing,2026-12-13
-gpt-6.2-sol,GPT-6.2 Sol,OpenAI,mid,2,10,0.1,0.5,,,,,,false,https://developers.openai.com/api/docs/pricing,2026-12-13
-gpt-6.1-terra,GPT-6.1 Terra,OpenAI,mid,1,5,0.05,0.5,,,,,,false,https://developers.openai.com/api/docs/pricing,2026-12-13
-gpt-6-luna,GPT-6 Luna,OpenAI,small,0.1,0.5,0.01,0.5,,,,,,false,https://developers.openai.com/api/docs/pricing,2026-12-13
-claude-fable-5-2,Claude Fable 5.2,Anthropic,top,8,40,0.2,0.5,,,,,,false,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-13
-claude-opus-5-5,Claude Opus 5.5,Anthropic,top,4,20,0.2,0.5,,,,,,false,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-13
-claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,mid,2,10,0.1,0.5,,,,,,false,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-13
-claude-haiku-5-5,Claude Haiku 5.5,Anthropic,small,0.1,0.5,0.01,0.5,,100000,0.5,2.5,0.05,false,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-13
-gemini-4-carbon,Gemini 4 Carbon,Google,top,4,20,0.2,0.5,,,,,,false,https://ai.google.dev/gemini-api/docs/pricing,2026-12-13
-gemini-4-neon,Gemini 4 Neon,Google,top,3,15,0.15,0.5,,,,,,false,https://ai.google.dev/gemini-api/docs/pricing,2026-12-13
-gemini-4-hydrogen,Gemini 4 Hydrogen,Google,mid,1.5,7.5,0.075,0.5,,,,,,true,https://ai.google.dev/gemini-api/docs/pricing,2026-12-13
-deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,mid,1.32,3.96,0.044,,0.5,,,,,false,https://api-docs.deepseek.com/quick_start/pricing,2026-12-13
-deepseek-flash,DeepSeek Flash (V4.1),DeepSeek,small,0.3,1.2,0.006,,0.5,,,,,false,https://api-docs.deepseek.com/quick_start/pricing,2026-12-13
+gpt-6.3-astra,GPT-6.3 Astra,OpenAI,top,8,40,0.4,0.5,,272000,16,60,0.8,false,https://developers.openai.com/api/docs/pricing,2026-12-15
+gpt-6.2-sol,GPT-6.2 Sol,OpenAI,mid,2,10,0.1,0.5,,,,,,false,https://developers.openai.com/api/docs/pricing,2026-12-15
+gpt-6.1-terra,GPT-6.1 Terra,OpenAI,mid,1,5,0.05,0.5,,,,,,false,https://developers.openai.com/api/docs/pricing,2026-12-15
+gpt-6-luna,GPT-6 Luna,OpenAI,small,0.1,0.5,0.01,0.5,,,,,,false,https://developers.openai.com/api/docs/pricing,2026-12-15
+claude-fable-5-2,Claude Fable 5.2,Anthropic,top,8,40,0.2,0.5,,,,,,false,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-15
+claude-opus-5-5,Claude Opus 5.5,Anthropic,top,4,20,0.2,0.5,,,,,,false,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-15
+claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,mid,2,10,0.1,0.5,,,,,,false,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-15
+claude-haiku-5-5,Claude Haiku 5.5,Anthropic,small,0.1,0.5,0.01,0.5,,100000,0.5,2.5,0.05,false,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-15
+gemini-4-carbon,Gemini 4 Carbon,Google,top,4,20,0.2,0.5,,,,,,false,https://ai.google.dev/gemini-api/docs/pricing,2026-12-15
+gemini-4-neon,Gemini 4 Neon,Google,top,3,15,0.15,0.5,,,,,,false,https://ai.google.dev/gemini-api/docs/pricing,2026-12-15
+gemini-4-hydrogen,Gemini 4 Hydrogen,Google,mid,1.5,7.5,0.075,0.5,,,,,,true,https://ai.google.dev/gemini-api/docs/pricing,2026-12-15
+deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,mid,1.32,3.96,0.044,,0.5,,,,,false,https://api-docs.deepseek.com/quick_start/pricing,2026-12-15
+deepseek-flash,DeepSeek Flash (V4.1),DeepSeek,small,0.3,1.2,0.006,,0.5,,,,,false,https://api-docs.deepseek.com/quick_start/pricing,2026-12-15
+amazon-ergo-1-0,Amazon Ergo 1.0,Amazon,mid,1,3,0.03,,,,,,,false,https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html,2026-12-15
