@@ -1,0 +1,40 @@
+name: Data correction
+description: Report a price that changed, a new model, or a wrong batch / cached / long-context rule
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: Every number here should come from a primary source. Please include a link so we can check and fix it quickly.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What needs correcting?
+      options:
+        - A price (input / output / cached)
+        - Batch or off-peak discount
+        - Long-context pricing
+        - A new or retired model
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What it says now
+      description: The entry, row or line as it is today.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: The maker's own page is best (spec sheet, pricing page, model card or file list).
+      placeholder: https://
+    validations:
+      required: true
