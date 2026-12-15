@@ -147,6 +147,7 @@
   {
    "id": "deepseek-flash",
    "name": "DeepSeek Flash (V4.1)",
+   "guide": "/guides/deepseek-v4-1-flash-1214",
    "maker": "DeepSeek",
    "tier": "small",
    "in": 0.3,
