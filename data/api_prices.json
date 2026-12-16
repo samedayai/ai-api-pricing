@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-17",
  "note": "USD per 1 million tokens, standard tier, from each maker's own pricing page. 'cached' = price for input the provider has cached (cache hit / cached input / context caching). Cache-write fees are not included. 'batch' = multiplier when the maker offers a batch (wait-up-to-24h) discount; null = no batch discount. 'long' = higher rates when one request's input goes over 'over' tokens (applies to the whole request).",
  "sources": {
   "OpenAI": "https://developers.openai.com/api/docs/pricing",
@@ -34,7 +34,13 @@
    "in": 2.0,
    "out": 10.0,
    "cached": 0.1,
-   "batch": 0.5
+   "batch": 0.5,
+   "long": {
+    "over": 272000,
+    "in": 4.0,
+    "out": 15.0,
+    "cached": 0.2
+   }
   },
   {
    "id": "gpt-6.1-terra",
@@ -44,7 +50,13 @@
    "in": 1.0,
    "out": 5.0,
    "cached": 0.05,
-   "batch": 0.5
+   "batch": 0.5,
+   "long": {
+    "over": 272000,
+    "in": 2.0,
+    "out": 7.5,
+    "cached": 0.1
+   }
   },
   {
    "id": "gpt-6-luna",
@@ -54,7 +66,13 @@
    "in": 0.1,
    "out": 0.5,
    "cached": 0.01,
-   "batch": 0.5
+   "batch": 0.5,
+   "long": {
+    "over": 272000,
+    "in": 0.2,
+    "out": 0.75,
+    "cached": 0.02
+   }
   },
   {
    "id": "claude-fable-5-2",
