@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17",
+ "checked": "2026-12-19",
  "note": "USD per 1 million tokens, standard tier, from each maker's own pricing page. 'cached' = price for input the provider has cached (cache hit / cached input / context caching). Cache-write fees are not included. 'batch' = multiplier when the maker offers a batch (wait-up-to-24h) discount; null = no batch discount. 'long' = higher rates when one request's input goes over 'over' tokens (applies to the whole request).",
  "sources": {
   "OpenAI": "https://developers.openai.com/api/docs/pricing",
@@ -143,6 +143,17 @@
   {
    "id": "gemini-4-hydrogen",
    "name": "Gemini 4 Hydrogen",
+   "maker": "Google",
+   "tier": "mid",
+   "in": 1.5,
+   "out": 7.5,
+   "cached": 0.075,
+   "batch": 0.5,
+   "free_tier": true
+  },
+  {
+   "id": "gemini-helium",
+   "name": "Gemini Helium",
    "maker": "Google",
    "tier": "mid",
    "in": 1.5,
